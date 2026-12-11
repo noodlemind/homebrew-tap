@@ -1,7 +1,6 @@
 class Blink < Formula
   desc "Local-first plain-text outliner, notebook, and structured Markdown CLI"
   homepage "https://github.com/noodlemind/blink"
-  version "0.12.1"
   license "MIT"
 
   on_macos do
